@@ -1,0 +1,83 @@
+1. Architecture Design
+
+Uses Clean Architecture with a CQRS-style Application Layer:
+
+Domain Layer: Core entities like Questions, Tests, Attempts.
+Application Layer: Business logic such as test generation and scoring.
+Infrastructure Layer: Database, storage.
+API Layer: REST APIs, JWT authentication, validation.
+
+The design keeps business logic independent from databases and frameworks.
+
+2. Question Categories
+
+Supports:
+
+Quantitative Aptitude
+Logical Reasoning
+Data Interpretation
+Analytical Reasoning
+
+Questions can be further organized using subcategories and tags for better filtering and test creation.
+
+3. Difficulty System
+
+Questions are classified as:
+
+Easy
+Medium
+Hard
+
+Future enhancement:
+
+Automatically adjust difficulty based on real user performance statistics.
+
+
+
+4. Data Model
+Core entities include:
+Users
+Questions
+Categories
+Tests
+Test Attempts
+Answers
+These entities form the foundation of the database structure and support test creation, attempt tracking, and result evaluation.
+
+
+5. Candidate Features
+Login and Registration
+Personal Dashboard
+Test Interface for attempting exams
+Timer and automatic answer saving
+Flag questions for later review
+Instant result generation after submission
+
+
+6. Admin Features
+Question Bank Management (Create, Edit, Delete Questions)
+Test Creation and Configuration
+Question Categorization and Difficulty Assignment
+Candidate Management
+Result and Performance Analytics
+Test Scheduling and Assignment
+
+
+7. Dynamic Test Generation
+
+Dynamic test generation allows users or administrators to create customized tests by selecting:
+
+Number of questions
+Question categories/topics
+Difficulty levels (Easy, Medium, Hard)
+
+The system then automatically generates a test matching the selected criteria from the available question bank.
+
+8. Suggested Tech Stack
+
+If built on the C#/.NET stack:
+
+Blazor
+ASP.NET Core Web API
+EF Core
+SQL Server
